@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T01:32:33Z",
+ "atualizado": "2026-12-07T05:28:48Z",
  "jogos": {
   "kinoloto": {
    "linhas": [
@@ -531,8 +531,7 @@
    ],
    "fonte": "carga inicial (colada)",
    "ultimo": "05/12/2026",
-   "ok": false,
-   "erro": "falha ao baixar https://www.nylottery.org/es/lotto/numeros-ganadores-anteriores: <urlopen error timed out>"
+   "ok": true
   },
   "lotinha": {
    "linhas": [
@@ -950,6 +949,8 @@
   },
   "triplo6": {
    "linhas": [
+    "06/12/2026: 10 21 26 32 41 46",
+    "04/12/2026: 03 12 25 27 30 49",
     "02/12/2026: 14 16 25 37 42 43",
     "29/11/2026: 24 32 35 47 49 52",
     "27/11/2026: 04 06 07 08 18 53",
@@ -961,7 +962,7 @@
     "13/11/2026: 23 29 31 33 38 40",
     "11/11/2026: 10 16 20 33 45 52"
    ],
-   "ultimo": "02/12/2026",
+   "ultimo": "06/12/2026",
    "ok": true
   },
   "megapower": {
