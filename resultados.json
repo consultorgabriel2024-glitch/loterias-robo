@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T10:19:34Z",
+ "atualizado": "2026-12-10T14:03:09Z",
  "jogos": {
   "kinoloto": {
    "linhas": [
@@ -63,6 +63,7 @@
   },
   "tinka": {
    "linhas": [
+    "09/12/2026: 26 30 36 42 50 53",
     "06/12/2026: 05 07 10 17 36 49",
     "02/12/2026: 18 19 26 31 42 44",
     "29/11/2026: 03 11 21 30 38 46",
@@ -76,7 +77,7 @@
     "01/11/2026: 14 19 35 41 46 50"
    ],
    "fonte": "carga inicial (colada)",
-   "ultimo": "06/12/2026",
+   "ultimo": "09/12/2026",
    "ok": true
   },
   "superball": {
@@ -444,6 +445,7 @@
   },
   "novaloto": {
    "linhas": [
+    "09/12/2026: 09 15 29 32 36 40",
     "05/12/2026: 06 07 09 10 22 24",
     "02/12/2026: 02 11 31 33 34 50",
     "28/11/2026: 20 24 26 30 47 49",
@@ -543,9 +545,8 @@
     "03/01/2026: 11 20 24 33 38 39"
    ],
    "fonte": "carga inicial (colada)",
-   "ultimo": "05/12/2026",
-   "ok": false,
-   "erro": "falha ao baixar https://www.nylottery.org/es/lotto/numeros-ganadores-anteriores: <urlopen error timed out>"
+   "ultimo": "09/12/2026",
+   "ok": true
   },
   "lotinha": {
    "linhas": [
