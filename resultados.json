@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T21:26:44Z",
+ "atualizado": "2026-12-12T01:53:42Z",
  "jogos": {
   "kinoloto": {
    "linhas": [
@@ -109,6 +109,7 @@
   },
   "kotipathi": {
    "linhas": [
+    "11/12/2026: 06 20 42 62",
     "10/12/2026: 33 49 57 68",
     "09/12/2026: 11 39 41 43",
     "08/12/2026: 53 54 57 70",
@@ -128,7 +129,7 @@
     "23/11/2026: 13 42 65 73"
    ],
    "fonte": "carga inicial (colada)",
-   "ultimo": "10/12/2026",
+   "ultimo": "11/12/2026",
    "ok": true
   },
   "chispa": {
@@ -554,8 +555,7 @@
    ],
    "fonte": "carga inicial (colada)",
    "ultimo": "09/12/2026",
-   "ok": false,
-   "erro": "falha ao baixar https://www.nylottery.org/es/lotto/numeros-ganadores-anteriores: <urlopen error timed out>"
+   "ok": true
   },
   "lotinha": {
    "linhas": [
