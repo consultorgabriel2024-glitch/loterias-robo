@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T16:56:08Z",
+ "atualizado": "2026-12-16T20:53:06Z",
  "jogos": {
   "kinoloto": {
    "linhas": [
@@ -400,6 +400,7 @@
   },
   "stlucia": {
    "linhas": [
+    "16/12/2026: 02 05 06 18",
     "15/12/2026: 16 17 18 20",
     "14/12/2026: 01 08 03 20",
     "12/12/2026: 02 06 14 17",
@@ -466,7 +467,7 @@
     "01/10/2026: 3 9 11 12"
    ],
    "fonte": "carga inicial (colada)",
-   "ultimo": "15/12/2026",
+   "ultimo": "16/12/2026",
    "ok": true
   },
   "novaloto": {
@@ -573,8 +574,7 @@
    ],
    "fonte": "carga inicial (colada)",
    "ultimo": "12/12/2026",
-   "ok": false,
-   "erro": "falha ao baixar https://www.nylottery.org/es/lotto/numeros-ganadores-anteriores: <urlopen error timed out>"
+   "ok": true
   },
   "lotinha": {
    "linhas": [
