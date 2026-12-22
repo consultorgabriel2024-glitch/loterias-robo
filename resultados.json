@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T05:03:36Z",
+ "atualizado": "2026-12-22T08:59:53Z",
  "jogos": {
   "kinoloto": {
    "linhas": [
@@ -24,8 +24,7 @@
    ],
    "fonte": "carga inicial (colada)",
    "ultimo": "18/12/2026",
-   "ok": false,
-   "erro": "falha ao baixar https://loteriaguru.com/chile-resultados-loteria/cl-kino/cl-kino-historico-de-resultados: The read operation timed out"
+   "ok": true
   },
   "megakino": {
    "linhas": [
@@ -1132,6 +1131,7 @@
   },
   "megapower": {
    "linhas": [
+    "21/12/2026: 03 06 10 28 52",
     "19/12/2026: 06 50 54 58 66",
     "16/12/2026: 01 12 15 28 67",
     "14/12/2026: 01 02 49 55 56",
@@ -1149,7 +1149,7 @@
     "16/11/2026: 17 35 48 60 69",
     "14/11/2026: 09 44 49 51 68"
    ],
-   "ultimo": "19/12/2026",
+   "ultimo": "21/12/2026",
    "ok": true
   },
   "lotocash": {
