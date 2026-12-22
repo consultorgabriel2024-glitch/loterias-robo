@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T08:59:53Z",
+ "atualizado": "2026-12-22T13:13:14Z",
  "jogos": {
   "kinoloto": {
    "linhas": [
@@ -603,7 +603,8 @@
    ],
    "fonte": "carga inicial (colada)",
    "ultimo": "19/12/2026",
-   "ok": true
+   "ok": false,
+   "erro": "falha ao baixar https://www.nylottery.org/es/lotto/numeros-ganadores-anteriores: <urlopen error timed out>"
   },
   "lotinha": {
    "linhas": [
