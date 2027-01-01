@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T01:20:59Z",
+ "atualizado": "2027-01-01T05:12:54Z",
  "jogos": {
   "kinoloto": {
    "linhas": [
@@ -115,7 +115,7 @@
   },
   "superball": {
    "linhas": [
-    "02/01/2027: 01 14 54 02",
+    "02/01/2027: 01 11 04 17",
     "31/12/2026: 08 16 61 79",
     "30/12/2026: 32 36 47 49",
     "28/12/2026: 04 32 35 72",
@@ -649,7 +649,8 @@
    ],
    "fonte": "carga inicial (colada)",
    "ultimo": "30/12/2026",
-   "ok": true
+   "ok": false,
+   "erro": "falha ao baixar https://www.nylottery.org/es/lotto/numeros-ganadores-anteriores: <urlopen error timed out>"
   },
   "lotinha": {
    "linhas": [
