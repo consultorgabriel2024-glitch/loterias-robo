@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T13:05:53Z",
+ "atualizado": "2027-01-01T16:58:29Z",
  "jogos": {
   "kinoloto": {
    "linhas": [
@@ -649,7 +649,8 @@
    ],
    "fonte": "carga inicial (colada)",
    "ultimo": "30/12/2026",
-   "ok": true
+   "ok": false,
+   "erro": "falha ao baixar https://www.nylottery.org/es/lotto/numeros-ganadores-anteriores: <urlopen error timed out>"
   },
   "lotinha": {
    "linhas": [
@@ -854,6 +855,7 @@
   },
   "super6": {
    "linhas": [
+    "3100 01/01/2027: 05 15 35 49 54 59",
     "3099 15/12/2026: 28 30 33 43 51 57",
     "3098 13/12/2026: 14 16 25 33 34 35",
     "3097 10/12/2026: 08 12 33 37 39 60",
@@ -900,7 +902,7 @@
     "3056 10/09/2026: 14 21 25 40 51 56",
     "3055 08/09/2026: 01 11 36 43 48 49"
    ],
-   "ultimo": "15/12/2026",
+   "ultimo": "01/01/2027",
    "ok": true
   },
   "diaale": {
